@@ -1,0 +1,36 @@
+{
+  "coreCS": [
+    "Explain indexing in databases and when it helps performance.",
+    "Describe process versus thread. When would you use multithreading?",
+    "What is normalization? Explain 3NF with an example.",
+    "How would you optimize search in sorted data? Discuss time complexity."
+  ],
+  "languages": [
+    "Explain pass-by-value versus pass-by-reference in your preferred language.",
+    "How does garbage collection work (or memory management) in the language you use?"
+  ],
+  "web": [
+    "Explain state management options in React (e.g. useState, Context, Redux).",
+    "Describe the lifecycle of an HTTP request from browser to server and back.",
+    "What is the difference between REST and GraphQL? When would you choose one?"
+  ],
+  "data": [
+    "Explain indexing and when it helps. What are trade-offs?",
+    "How would you design a schema for [e.g. user + orders]?",
+    "When would you choose SQL versus NoSQL for a project?"
+  ],
+  "dsa": [
+    "How would you optimize search in sorted data? Which approach and why?",
+    "Explain time complexity of merge sort. Can you do it in place?",
+    "How would you detect a cycle in a linked list?",
+    "Describe an approach to find the longest substring without repeating characters."
+  ],
+  "testing": [
+    "How do you approach unit testing for a new feature?",
+    "Explain difference between unit, integration, and e2e tests."
+  ],
+  "hr": [
+    "Tell me about a time you faced a tight deadline. How did you handle it?",
+    "Where do you see yourself in 3 years?"
+  ]
+}
